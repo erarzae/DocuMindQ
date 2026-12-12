@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4f7f6;
+  --foreground: #102420;
+  --surface: #ffffff;
+  --surface-raised: #fbfdfc;
+  --muted: #5d716c;
+  --muted-soft: #6b7a76;
+  --border: #dce5e1;
+  --border-strong: #c4d2cd;
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --accent-soft: #e2f3ef;
+  --sidebar: #0b1f1c;
+  --sidebar-raised: #12302b;
+  --sidebar-foreground: #e6f1ee;
+  --sidebar-muted: #93aaa4;
+  --danger: #b42318;
+  --danger-soft: #fef3f2;
+  /* Official DocuMindQ brand palette, sampled from the supplied logo. */
+  --brand-navy: #102040;
+  --brand-navy-deep: #0a1628;
+  --brand-blue: #2060f0;
+  --brand-blue-strong: #2050d0;
+  --brand-mist: #eef3fb;
+  --font-sans-stack: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono-stack: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+    "Liberation Mono", monospace;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-muted: var(--muted);
+  --color-muted-soft: var(--muted-soft);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-soft: var(--accent-soft);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-raised: var(--sidebar-raised);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-muted: var(--sidebar-muted);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-brand-navy: var(--brand-navy);
+  --color-brand-navy-deep: var(--brand-navy-deep);
+  --color-brand-blue: var(--brand-blue);
+  --color-brand-blue-strong: var(--brand-blue-strong);
+  --color-brand-mist: var(--brand-mist);
+  --font-sans: var(--font-sans-stack);
+  --font-mono: var(--font-mono-stack);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans-stack);
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/*
+ * Chat workspace heights use dvh so the input stays visible when a mobile
+ * keyboard reduces the visual viewport. The vh line is the older-browser
+ * fallback.
+ */
+.chat-workspace-height {
+  height: min(88vh, 980px);
+  height: min(88dvh, 980px);
+}
+
+.comparison-chat-height {
+  height: min(80vh, 820px);
+  height: min(80dvh, 820px);
+}
+
+@media (min-width: 640px) {
+  .chat-workspace-height {
+    min-height: 560px;
+  }
+
+  .comparison-chat-height {
+    min-height: 520px;
+  }
+}
+
+/* Subtle scientific grid used on marketing/auth surfaces. */
+.bg-scientific-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 255 255 / 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}

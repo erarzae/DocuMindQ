@@ -1,0 +1,140 @@
+{
+  "title": {
+    "value": "Synthetic Viewpoint on Low-Cost Water-Quality Sensors",
+    "basis": "explicit",
+    "page": 1,
+    "quote": "Synthetic Viewpoint on Low-Cost Water-Quality Sensors",
+    "verified": true
+  },
+  "abstract": {
+    "value": "",
+    "basis": "not_reported",
+    "page": null,
+    "quote": null,
+    "verified": false
+  },
+  "researchObjectives": [
+    {
+      "value": "Discuss low-cost optical sensor calibration for turbidity estimation.",
+      "basis": "explicit",
+      "page": 1,
+      "quote": "estimate turbidity in rivers",
+      "verified": true
+    }
+  ],
+  "researchQuestions": [
+    {
+      "value": "Whether calibration models learn specific channel interactions or mainly capture site-specific patterns.",
+      "basis": "inferred",
+      "page": null,
+      "quote": null,
+      "verified": false
+    }
+  ],
+  "hypotheses": [
+    {
+      "value": "",
+      "basis": "not_reported",
+      "page": null,
+      "quote": null,
+      "verified": false
+    }
+  ],
+  "methodology": [
+    {
+      "value": "Critical discussion of recent sensor calibration studies.",
+      "basis": "explicit",
+      "page": 1,
+      "quote": "Sensor drift and calibration choices",
+      "verified": true
+    }
+  ],
+  "studyDesign": [
+    {
+      "value": "Viewpoint/commentary; no original experimental design was reported.",
+      "basis": "inferred",
+      "page": null,
+      "quote": null,
+      "verified": false
+    }
+  ],
+  "materialsAndMethods": [
+    {
+      "value": "",
+      "basis": "not_reported",
+      "page": null,
+      "quote": null,
+      "verified": false
+    }
+  ],
+  "sampleSizeAndPopulation": [
+    {
+      "value": "",
+      "basis": "not_reported",
+      "page": null,
+      "quote": null,
+      "verified": false
+    }
+  ],
+  "keyFindings": [
+    {
+      "value": "The referenced models were predictive, with RP values above 0.7 and at most about 0.9.",
+      "basis": "explicit",
+      "page": 1,
+      "quote": "RP values of above 0.7 and maximally about 0.9",
+      "verified": true
+    }
+  ],
+  "numericalResults": [
+    {
+      "value": "Sensor models often reached about 85% correlation with reference measurements.",
+      "basis": "explicit",
+      "page": 1,
+      "quote": "high correlation (at the 85% level)",
+      "verified": true
+    }
+  ],
+  "statisticalMethodsAndResults": [
+    {
+      "value": "RMSE was used to quantify predictive performance.",
+      "basis": "explicit",
+      "page": 1,
+      "quote": "root mean square error (RMSE)",
+      "verified": true
+    }
+  ],
+  "authorsConclusions": [
+    {
+      "value": "The author values work that puts methodological claims into perspective.",
+      "basis": "explicit",
+      "page": 3,
+      "quote": "putting putative methodological advances into scientific perspective",
+      "verified": true
+    }
+  ],
+  "acknowledgedLimitations": [
+    {
+      "value": "High-quality reference measurements are limited.",
+      "basis": "explicit",
+      "page": 1,
+      "quote": "the number of high-quality reference measurements is limited",
+      "verified": true
+    }
+  ],
+  "futureResearchRecommendations": [
+    {
+      "value": "",
+      "basis": "not_reported",
+      "page": null,
+      "quote": null,
+      "verified": false
+    }
+  ],
+  "meta": {
+    "model": "subq-savant-1.4",
+    "extractedAt": "2026-12-10T09:30:00.000Z",
+    "pageCount": 3,
+    "unverifiedCount": 1,
+    "notReportedCount": 5
+  }
+}

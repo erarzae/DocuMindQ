@@ -1,0 +1,37 @@
+{
+  "name": "documindq",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test:research": "node --import ./tests/register-alias.mjs tests/research-regression.mjs && node --import ./tests/register-alias.mjs tests/pdf-pipeline.mjs && node --import ./tests/register-alias.mjs tests/legacy-cache.mjs && node --import ./tests/register-alias.mjs tests/appraisal.mjs && node --import ./tests/register-alias.mjs tests/synthesis.mjs && node --import ./tests/register-alias.mjs tests/cache-versioning.mjs && node --import ./tests/register-alias.mjs tests/subq-usage.mjs && node --import ./tests/register-alias.mjs tests/processing-recovery.mjs && node --import ./tests/register-alias.mjs tests/auth-recovery.mjs && node --import ./tests/register-alias.mjs tests/chat-reliability.mjs && node --import ./tests/register-alias.mjs tests/usage-overview.mjs && node --import ./tests/register-alias.mjs tests/observability.mjs && node --import ./tests/register-alias.mjs tests/polling.mjs && node --import ./tests/register-alias.mjs tests/frontend-a11y.mjs && node --import ./tests/register-alias.mjs tests/landing.mjs && node --import ./tests/register-alias.mjs tests/production-readiness.mjs && node --import ./tests/register-alias.mjs tests/security-hardening.mjs && node --import ./tests/register-alias.mjs tests/account-lifecycle.mjs && node --import ./tests/register-alias.mjs tests/export-formats.mjs && node --import ./tests/register-alias.mjs tests/credit-protection.mjs"
+  },
+  "dependencies": {
+    "@pdf-lib/fontkit": "^1.1.1",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "docx": "^9.16.2",
+    "next": "16.5.1",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
